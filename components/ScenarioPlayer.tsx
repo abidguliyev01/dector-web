@@ -362,9 +362,6 @@ export function ScenarioPlayer({
                       {statusBadge.label}
                     </span>
                   </span>
-                  <span className="border border-[#1F1F1F] bg-[#0A0A0A] px-2 py-0.5 text-[9px] text-[#8A8A8A]">
-                    Illustrative simulation
-                  </span>
                 </div>
               </div>
 

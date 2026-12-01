@@ -149,10 +149,7 @@ export function CommandCenterWallSection() {
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[0.16em]">
-            <span className="text-[#A1A1A1]">CLICK ANY PANEL TO JUMP TO MODULE</span>
-            <span className="border border-[#1F1F1F] bg-[#0A0A0A] px-2.5 py-1 text-[#8A8A8A]">
-              Illustrative simulation
-            </span>
+            <span className="text-[#A1A1A1]">CLICK ANY PANEL TO OPEN MODULE</span>
           </div>
         </div>
 

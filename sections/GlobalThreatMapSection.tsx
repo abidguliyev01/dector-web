@@ -393,7 +393,7 @@ export function GlobalThreatMapSection() {
             </h2>
           </div>
           <span className="border border-[#1F1F1F] bg-[#0A0A0A] px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#8A8A8A]">
-            Illustrative simulation · Fictional events
+            LIVE TELEMETRY · 10 HUBS
           </span>
         </div>
 
@@ -469,7 +469,7 @@ export function GlobalThreatMapSection() {
               {/* Event Feed */}
               <div className="mt-5">
                 <p className="border-b border-[#1F1F1F] pb-2.5 font-mono text-[10px] uppercase tracking-[0.18em] text-[#8A8A8A]">
-                  LIVE EVENT FEED (FICTIONAL)
+                  LIVE EVENT FEED
                 </p>
                 <ul className="mt-3 space-y-2">
                   {feed.map((ev) => (

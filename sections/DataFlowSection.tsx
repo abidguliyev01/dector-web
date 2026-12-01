@@ -16,22 +16,22 @@ const STAGES: readonly FlowStage[] = [
   {
     code: "01",
     label: "RAW INPUTS",
-    caption: "Camera frames, document scans, and transaction rows stream in as raw telemetry.",
+    caption: "Camera frames, documents, and transactions stream in.",
   },
   {
     code: "02",
     label: "DECTOR CORE",
-    caption: "Signals converge into the central ZODIAC 4.0 correlation core.",
+    caption: "Signals converge into the ZODIAC 4.0 core.",
   },
   {
     code: "03",
     label: "SHARED AI RINGS",
-    caption: "AI, Computer Vision, Data Analysis, Anomaly Detection, and Security Intelligence filter noise.",
+    caption: "AI, vision, and anomaly layers filter noise.",
   },
   {
     code: "04",
     label: "HUMAN VERIFICATION",
-    caption: "Structured alerts and reports route to the final red Human Verification gate.",
+    caption: "Alerts and reports route to human verification.",
   },
 ];
 
@@ -305,9 +305,7 @@ export function DataFlowSection() {
         {/* Top Bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#1F1F1F] pb-4 font-mono text-[10.5px] uppercase tracking-[0.2em]">
           <span className="text-[#8A8A8A]">04 // SIGNAL PROCESSING PIPELINE</span>
-          <span className="border border-[#1F1F1F] bg-[#0A0A0A] px-2.5 py-0.5 text-[9.5px] text-[#8A8A8A]">
-            Illustrative simulation
-          </span>
+          <span className="text-[9.5px] text-[#8A8A8A]">ZODIAC 4.0</span>
         </div>
 
         {/* Full-Width Interactive Particle Canvas */}

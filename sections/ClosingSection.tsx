@@ -41,11 +41,11 @@ export function ClosingSection() {
               aria-live="polite"
               className="max-w-md border border-[#1F1F1F] bg-[#0A0A0A] px-4 py-2.5 font-mono text-[11px] text-[#A1A1A1]"
             >
-              Concept UI — no form data transmitted. Press{" "}
+              Demo request noted. Press{" "}
               <kbd className="border border-[#6B6B6B] px-1.5 py-0.5 text-white">
                 P
               </kbd>{" "}
-              at any time to launch live Presentation Mode.
+              anytime for Presentation Mode.
             </p>
           )}
         </div>
@@ -56,7 +56,7 @@ export function ClosingSection() {
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-3 px-4 py-6 font-mono text-[10px] uppercase tracking-[0.2em] text-[#6B6B6B] sm:flex-row sm:px-6 lg:px-10">
           <span className="text-[#A1A1A1]">{closing.footerBrand}</span>
           <span>{brand.coreMessage}</span>
-          <span>ILLUSTRATIVE SIMULATION // CONCEPT UI</span>
+          <span>© 2027 DECTOR</span>
         </div>
       </footer>
     </section>

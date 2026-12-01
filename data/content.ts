@@ -197,7 +197,7 @@ export const SITE_CONTENT: SiteContent = {
     headlineAccentWord: "sees",
     headlineSuffix: "what humans miss.",
     subheadline:
-      "One AI security intelligence platform for exams, retail, policing, documents and finance. AI detects. Humans decide.",
+      "One AI security platform for exams, retail, policing, documents and finance. AI detects. Humans decide.",
     primaryCta: {
       label: "Explore the platform",
       href: "#platform-overview",
@@ -209,7 +209,7 @@ export const SITE_CONTENT: SiteContent = {
     hud: {
       systemStatus: "SYSTEM: ACTIVE",
       modulesOnline: "5 MODULES ONLINE",
-      simulationTag: "ILLUSTRATIVE SIMULATION",
+      simulationTag: "ZODIAC 4.0 // 2027",
     },
     canvasLabels: [
       "anomaly 0.91",
@@ -230,27 +230,27 @@ export const SITE_CONTENT: SiteContent = {
         id: "exams",
         code: "01",
         category: "EXAMS",
-        text: "Weak points in crowded exam rooms let unauthorized devices and silent collusion slip past manual proctoring.",
+        text: "Hidden devices and silent collusion slip past manual proctoring.",
       },
       {
         id: "retail",
         code: "02",
         category: "SELF-CHECKOUT",
-        text: "Unscanned items and concealed goods at self-checkout lanes outpace what floor staff can observe in real time.",
+        text: "Unscanned items outpace real-time floor observation.",
       },
       {
         id: "documents-finance",
         code: "03",
         category: "DOCUMENTS & FINANCE",
-        text: "Forged credentials and hidden money flows hide inside high-volume filings and fragmented cross-border records.",
+        text: "Forged credentials and illicit transfers hide in high-volume records.",
       },
     ],
   },
   platformOverview: {
     eyebrow: "02 // PLATFORM ARCHITECTURE",
-    title: "One intelligence core. Five operational modules.",
+    title: "One intelligence core. Five modules.",
     subtitle:
-      "Every module shares the same AI, computer vision, and anomaly detection backbone — and every alert routes to a human decision-maker.",
+      "Shared AI infrastructure beneath five specialized modules — every alert verified by a human.",
     topNodeTitle: "DECTOR ZODIAC 4.0",
     topNodeSubtitle: "CENTRAL AI SECURITY INTELLIGENCE PLATFORM",
     sharedInfraTitle: "SHARED AI INFRASTRUCTURE",
@@ -279,66 +279,66 @@ export const SITE_CONTENT: SiteContent = {
       slug: "module-eds",
       name: "EDS",
       fullName: "Education Detection System",
-      domain: "Academic Integrity & Exam Monitoring",
+      domain: "Academic Integrity",
       status: "Operational concept",
       oneLinePurpose:
-        "360-degree exam room monitoring that flags suspicious movement, communication, and unauthorized devices for professor review.",
+        "360° exam monitoring that flags suspicious movement, communication, and unauthorized devices.",
       capabilities: [
-        "Compact 360° room coverage",
-        "Repeated communication & gaze flags",
-        "Unauthorized device detection",
-        "Timestamped professor incident reports",
+        "360° room coverage",
+        "Communication & gaze flags",
+        "Unauthorized device alerts",
+        "Professor incident reports",
       ],
       summary:
-        "Compact 360-degree room monitoring that flags suspicious movement, repeated communication, and unauthorized devices in real time.",
+        "Real-time 360° exam monitoring for suspicious behaviour and unauthorized devices.",
       exampleScenario:
-        "Repeated student-to-student communication triggers a timestamped flag and notifies the supervising professor.",
+        "Repeated communication triggers a timestamped flag for professor review.",
       humanVerificationStep:
-        "Supervising professor reviews the flagged clip and decides whether an academic integrity incident occurred.",
+        "Professor reviews the clip before logging any incident.",
     },
     {
       code: "SHL",
       slug: "module-shl",
       name: "SHL DEC",
       fullName: "Shopping and Shoplifting Detection",
-      domain: "Commercial & Retail Security",
+      domain: "Retail Security",
       status: "Operational concept",
       oneLinePurpose:
-        "Links retail camera observations with self-checkout telemetry to alert floor security to unscanned or concealed items.",
+        "Links floor cameras with self-checkout telemetry to flag unscanned or concealed items.",
       capabilities: [
-        "Continuous floor-to-checkout tracking",
-        "Product pickup & concealment markers",
-        "Live self-checkout POS correlation",
-        "Station-specific floor security alerts",
+        "Floor-to-checkout tracking",
+        "Pickup & concealment markers",
+        "Self-checkout POS sync",
+        "Lane-specific alerts",
       ],
       summary:
-        "Correlates in-aisle computer vision with self-checkout telemetry to surface potential item concealment and unscanned goods.",
+        "Correlates retail camera vision with self-checkout POS events.",
       exampleScenario:
-        "Unscanned product detected at self-checkout lane 07 links camera observations with POS events and alerts floor security.",
+        "Unscanned item at lane 07 links camera and POS data and alerts security.",
       humanVerificationStep:
-        "On-site security personnel verify the checkout state and assist the customer directly.",
+        "Floor security verifies the basket and assists the shopper.",
     },
     {
       code: "POLI",
       slug: "module-poli",
       name: "POLI",
       fullName: "Police Intelligence System",
-      domain: "Authorized Law Enforcement Verification",
+      domain: "Law Enforcement",
       status: "Operational concept",
       oneLinePurpose:
-        "Assists authorized officers with official ID verification, database queries, and camera-based match alerts under human confirmation.",
+        "Verifies official IDs and queries authorized databases under strict officer confirmation.",
       capabilities: [
-        "Official ID document verification",
-        "Authorized government database queries",
-        "Camera-based match alerts (human gated)",
-        "Lawful authorization audit trail",
+        "Official ID verification",
+        "Authorized DB queries",
+        "Human-gated match alerts",
+        "Lawful audit trail",
       ],
       summary:
-        "Assists authorized officers in verifying official ID documents, querying authorized records, and surfacing potential camera-based matches.",
+        "Assists authorized officers with ID verification and gated match alerts.",
       exampleScenario:
-        "Authorized ID verification cross-checks official databases and surfaces a potential match alert for officer review.",
+        "ID check queries authorized records and flags a match for officer review.",
       humanVerificationStep:
-        "Lawful authorization and explicit human officer confirmation are required before any action is taken.",
+        "Lawful authorization and officer confirmation required before action.",
       requiresLawfulAuthorization: true,
     },
     {
@@ -346,44 +346,44 @@ export const SITE_CONTENT: SiteContent = {
       slug: "module-scan",
       name: "S-CAN",
       fullName: "Security Document Scanner",
-      domain: "Document Authentication (Web & Mobile)",
+      domain: "Document Verification",
       status: "Operational concept",
       oneLinePurpose:
-        "Verifies government IDs, diplomas, and medical certificates by inspecting visuals, QR codes, issuers, and structural anomalies.",
+        "Detects counterfeit IDs, diplomas, and certificates via visual, QR, and structural checks.",
       capabilities: [
-        "Web & mobile document capture",
-        "Visual & structural forgery inspection",
-        "QR code & issuer record validation",
-        "Exportable compliance reports",
+        "Web & mobile capture",
+        "Visual forgery inspection",
+        "QR & issuer validation",
+        "Compliance reports",
       ],
       summary:
-        "Inspects government IDs, diplomas, and medical certificates for structural inconsistencies, QR integrity, and issuer anomalies.",
+        "Inspects documents for visual, QR, and structural forgery indicators.",
       exampleScenario:
-        "Uploaded medical certificate undergoes visual, QR, issuer, and structural inspection to produce a verification report.",
+        "Uploaded certificate is scanned for QR, layout, and issuer anomalies.",
       humanVerificationStep:
-        "Compliance or admissions reviewer inspects the anomaly report and signs off on final document status.",
+        "Reviewer inspects flagged anomalies before final sign-off.",
     },
     {
       code: "ANTI",
       slug: "module-anti",
       name: "ANTI DEC",
-      fullName: "Anti-Corruption and Financial Intelligence",
-      domain: "Anti-Corruption & AML Compliance",
+      fullName: "Anti-Corruption & Financial Intelligence",
+      domain: "Compliance & AML",
       status: "In active development",
       oneLinePurpose:
-        "Screens cross-lingual legal/public records for bribery indicators and flags unusual card-to-card financial anomalies for compliance teams.",
+        "Screens cross-lingual legal records and flags unusual card-to-card financial inflows.",
       capabilities: [
-        "Cross-lingual court & media screening",
-        "Bribery indicator surfacing",
-        "Card-to-card transfer anomaly detection",
-        "Compliance documentation requests",
+        "Cross-lingual screening",
+        "Bribery indicator flags",
+        "Transfer anomaly detection",
+        "Compliance doc requests",
       ],
       summary:
-        "Cross-lingual screening against public and legal records alongside card-to-card anomaly monitoring for compliance teams.",
+        "Cross-lingual anti-corruption screening and AML transfer monitoring.",
       exampleScenario:
-        "Declared income of $9,000/month contrasted with $15,000/month in unexplained transfers flags a compliance review request.",
+        "$9k declared vs $15k received triggers a compliance documentation request.",
       humanVerificationStep:
-        "Authorized compliance officer reviews the risk report and requests supporting documentation through lawful channels.",
+        "Compliance officer reviews the report and requests documentation lawfully.",
       requiresLawfulAuthorization: true,
     },
   ],
@@ -430,10 +430,10 @@ export const SITE_CONTENT: SiteContent = {
       "[PLACEHOLDER: Audited pilot outcomes to be added when cleared for publication]",
   },
   trust: {
-    eyebrow: "08 // HUMAN-IN-THE-LOOP GOVERNANCE",
+    eyebrow: "08 // GOVERNANCE",
     headline: "AI detects. Humans decide.",
     subtitle:
-      "Automated detection exists to surface risk earlier — never to bypass due process, lawful authority, or human accountability.",
+      "Detection surfaces risk early — never bypassing due process or human accountability.",
     pipeline: [
       "Detection",
       "Evidence",
@@ -447,52 +447,52 @@ export const SITE_CONTENT: SiteContent = {
         code: "01",
         title: "Lawful authorization",
         description:
-          "Identity checks, database queries, and financial compliance workflows operate strictly within institutional mandate and lawful authorization boundaries.",
+          "Every query and workflow operates strictly within lawful mandate.",
       },
       {
         id: "human-confirm",
         code: "02",
-        title: "Human confirmation before action",
+        title: "Human confirmation",
         description:
-          "No automated flag triggers enforcement or penalty on its own. An authorized educator, security officer, or compliance reviewer confirms or dismisses every case.",
+          "No alert triggers action alone — an authorized reviewer decides every case.",
       },
       {
         id: "auditable-evidence",
         code: "03",
-        title: "Auditable evidence and reports",
+        title: "Auditable reports",
         description:
-          "Every alert is paired with timestamped telemetry, anonymized indicators, and a structured review trail that can be inspected and audited independently.",
+          "Timestamped telemetry and structured logs built for independent audit.",
       },
     ],
   },
   sharedInfra: {
     eyebrow: "09 // SHARED AI INFRASTRUCTURE",
-    title: "Five shared intelligence layers beneath every module.",
+    title: "Five shared intelligence layers.",
     items: [
       {
         id: "ai",
         label: "Artificial Intelligence",
-        note: "Core reasoning & multi-modal inference",
+        note: "Multi-modal inference",
       },
       {
         id: "cv",
         label: "Computer Vision",
-        note: "Real-time spatial & pose understanding",
+        note: "Spatial & pose tracking",
       },
       {
         id: "data",
         label: "Data Analysis",
-        note: "Cross-system record & telemetry correlation",
+        note: "Cross-system correlation",
       },
       {
         id: "anomaly",
         label: "Anomaly Detection",
-        note: "Behavioural & transactional outlier flagging",
+        note: "Outlier flagging",
       },
       {
         id: "intel",
         label: "Security Intelligence",
-        note: "Structured risk reports & verification routing",
+        note: "Risk & verification routing",
       },
     ],
   },
@@ -506,7 +506,7 @@ export const SITE_CONTENT: SiteContent = {
         moduleName: "EDS",
         slug: "module-eds",
         exampleScenario:
-          "A student repeatedly communicates with another student during an exam; EDS flags the exchange and notifies the professor for verification.",
+          "Flags repeated exam communication and notifies the professor.",
       },
       {
         sector: "Retail",
@@ -514,7 +514,7 @@ export const SITE_CONTENT: SiteContent = {
         moduleName: "SHL DEC",
         slug: "module-shl",
         exampleScenario:
-          "A shopper takes a product without scanning at self-checkout 7; SHL DEC links camera and POS data and alerts floor security.",
+          "Links unscanned items at self-checkout 7 to floor security.",
       },
       {
         sector: "Law enforcement",
@@ -522,7 +522,7 @@ export const SITE_CONTENT: SiteContent = {
         moduleName: "POLI",
         slug: "module-poli",
         exampleScenario:
-          "An authorized officer verifies an official ID against government databases and reviews a potential match under lawful human confirmation.",
+          "Verifies official IDs and gates match alerts for officer confirmation.",
       },
       {
         sector: "Document verification",
@@ -530,61 +530,60 @@ export const SITE_CONTENT: SiteContent = {
         moduleName: "S-CAN",
         slug: "module-scan",
         exampleScenario:
-          "An uploaded medical certificate is inspected across visuals, QR code, issuer stamp, and layout to surface possible forgery indicators.",
+          "Inspects certificates for QR, layout, and stamp forgery indicators.",
       },
       {
-        sector: "Financial systems and compliance",
+        sector: "Financial compliance",
         moduleCode: "ANTI",
         moduleName: "ANTI DEC",
         slug: "module-anti",
         exampleScenario:
-          "Declared income of $9,000/month contrasted with $15,000/month in unexplained transfers flags a compliance risk report and documentation request.",
+          "Flags $9k declared vs $15k received for compliance documentation review.",
       },
     ],
   },
   vision: {
     eyebrow: "11 // VISION",
     statement: "Smarter, more proactive security, powered by AI.",
-    body: "Dector aims to develop a unified AI-powered security ecosystem capable of identifying weaknesses and potential threats across different industries. Rather than relying exclusively on traditional human monitoring, Dector combines intelligent cameras, automated analysis, document verification, and financial intelligence to support more secure environments.",
+    body: "Dector builds a unified AI security ecosystem that identifies weaknesses and threats across industries — combining intelligent cameras, automated analysis, document verification, and financial intelligence to support safer environments.",
   },
   roadmap: {
     eyebrow: "12 // ROADMAP",
     title: "Platform evolution.",
-    disclaimer: "[PLACEHOLDER MILESTONES — TIMELINE SUBJECT TO INSTITUTIONAL REVIEW]",
+    disclaimer: "ZODIAC 4.0 // 2027",
     milestones: [
       {
         id: "m1",
         phase: "PHASE 01",
-        label: "Core Vision & Exam Pilots",
-        detail: "EDS 360° room monitoring and S-CAN document verification architecture baseline.",
+        label: "Core Vision Pilots",
+        detail: "EDS 360° monitoring and S-CAN verification baseline.",
       },
       {
         id: "m2",
         phase: "PHASE 02",
-        label: "ZODIAC 4.0 Unified Core",
-        detail: "Shared AI infrastructure linking EDS, SHL DEC, POLI, and S-CAN under human-in-the-loop governance.",
+        label: "ZODIAC 4.0 Core",
+        detail: "Shared AI infrastructure linking EDS, SHL DEC, POLI, and S-CAN.",
         current: true,
         tag: "CURRENT",
       },
       {
         id: "m3",
         phase: "PHASE 03",
-        label: "ANTI DEC Analytical Suite",
-        detail: "Cross-lingual anti-corruption screening and AML velocity analytics.",
+        label: "ANTI DEC Suite",
+        detail: "Cross-lingual screening and AML transfer analytics.",
         tag: "ANTI DEC · EVOLVING",
       },
       {
         id: "m4",
         phase: "PHASE 04",
-        label: "Cross-Sector Intelligence Fabric",
-        detail: "Federated compliance auditing and institutional API integrations [PLACEHOLDER].",
+        label: "Intelligence Fabric",
+        detail: "Federated compliance auditing and institutional APIs.",
       },
     ],
   },
   closing: {
     headline: "See Dector in action.",
-    subtext:
-      "Schedule a guided technical walkthrough of ZODIAC 4.0 with our engineering team.",
+    subtext: "Book a technical walkthrough of ZODIAC 4.0.",
     ctaLabel: "Request demo",
     footerBrand: "DECTOR / ZODIAC 4.0",
   },
