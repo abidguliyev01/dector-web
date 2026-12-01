@@ -13,11 +13,14 @@ export const PRESENTATION_SLIDES: readonly SlideDefinition[] = [
   { id: "top", title: "Hero — DECTOR ZODIAC 4.0" },
   { id: "problem", title: "The Blind Spot" },
   { id: "platform-overview", title: "Platform Architecture" },
+  { id: "threat-map", title: "Global Threat Intelligence Map" },
+  { id: "data-flow", title: "Signal Processing Pipeline" },
   { id: "module-eds", title: "Module 01 — EDS", shortcut: "1" },
   { id: "module-shl", title: "Module 02 — SHL DEC", shortcut: "2" },
   { id: "module-poli", title: "Module 03 — POLI", shortcut: "3" },
   { id: "module-scan", title: "Module 04 — S-CAN", shortcut: "4" },
   { id: "module-anti", title: "Module 05 — ANTI DEC", shortcut: "5" },
+  { id: "command-center", title: "Live Command Center Wall" },
   { id: "trust", title: "Human-in-the-Loop Governance" },
   { id: "infrastructure", title: "Shared AI Infrastructure" },
   { id: "sectors", title: "Who It's For" },
@@ -27,11 +30,11 @@ export const PRESENTATION_SLIDES: readonly SlideDefinition[] = [
 ];
 
 const MODULE_KEY_TO_INDEX: Record<string, number> = {
-  "1": 3,
-  "2": 4,
-  "3": 5,
-  "4": 6,
-  "5": 7,
+  "1": 5,
+  "2": 6,
+  "3": 7,
+  "4": 8,
+  "5": 9,
 };
 
 export function PresentationMode() {

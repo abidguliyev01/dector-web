@@ -1,11 +1,14 @@
 import { HeroSection } from "@/sections/HeroSection";
 import { ProblemSection } from "@/sections/ProblemSection";
 import { PlatformOverviewSection } from "@/sections/PlatformOverviewSection";
+import { GlobalThreatMapSection } from "@/sections/GlobalThreatMapSection";
+import { DataFlowSection } from "@/sections/DataFlowSection";
 import { EdsScenario } from "@/modules/eds/EdsScenario";
 import { ShlScenario } from "@/modules/shl/ShlScenario";
 import { PoliScenario } from "@/modules/poli/PoliScenario";
 import { ScanScenario } from "@/modules/scan/ScanScenario";
 import { AntiScenario } from "@/modules/anti/AntiScenario";
+import { CommandCenterWallSection } from "@/sections/CommandCenterWallSection";
 import { TrustSection } from "@/sections/TrustSection";
 import { SharedInfraSection } from "@/sections/SharedInfraSection";
 import { WhoItsForSection } from "@/sections/WhoItsForSection";
@@ -28,6 +31,14 @@ export default function HomePage() {
         <PlatformOverviewSection />
       </div>
 
+      <div data-slide="threat-map">
+        <GlobalThreatMapSection />
+      </div>
+
+      <div data-slide="data-flow">
+        <DataFlowSection />
+      </div>
+
       {/* All Five Scenario Theatres */}
       <div id="modules">
         <div data-slide="module-eds">
@@ -45,6 +56,10 @@ export default function HomePage() {
         <div data-slide="module-anti">
           <AntiScenario />
         </div>
+      </div>
+
+      <div data-slide="command-center">
+        <CommandCenterWallSection />
       </div>
 
       <div data-slide="trust">

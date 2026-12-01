@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Logo } from "@/components/Logo";
+import { HeroChevron3D } from "@/components/HeroChevron3D";
 import { HeroCanvas } from "@/components/HeroCanvas";
 import { SITE_CONTENT } from "@/data/content";
 
@@ -59,15 +59,15 @@ export function HeroSection() {
       </div>
 
       {/* Center hero composition */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col items-center justify-center px-4 py-14 text-center sm:px-6 lg:px-10">
-        {/* Large white Dector chevron icon */}
+      <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col items-center justify-center px-4 py-10 text-center sm:px-6 lg:px-10">
+        {/* 3D Wireframe + Particle Dector Chevron Centerpiece */}
         <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.08, ease: DECTOR_EASE }}
-          className="mb-7"
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.75, delay: 0.08, ease: DECTOR_EASE }}
+          className="flex w-full justify-center"
         >
-          <Logo size={54} color="#FFFFFF" ariaLabel="DECTOR" />
+          <HeroChevron3D />
         </motion.div>
 
         {/* Mono eyebrow: DECTOR / ZODIAC 4.0 */}
