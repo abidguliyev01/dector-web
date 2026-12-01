@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #000000;
+  --bg-surface: #0a0a0a;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1a1;
+  --text-muted: #8a8a8a;
+  --border-subtle: #1f1f1f;
+  --accent-signal: #ff2d2d;
+  --accent-signal-glow: rgba(255, 45, 45, 0.14);
+  --ease-dector: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-surface: var(--bg-surface);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-accent-signal: var(--accent-signal);
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Hide default cursor only when fine-pointer custom cursor is active */
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+}
+
+::selection {
+  background-color: var(--accent-signal);
+  color: var(--text-primary);
+}
+
+/* Visible accessible focus states */
+:focus-visible {
+  outline: 1px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
+/* Subtle dark depth utility allowed by design rules */
+.surface-depth {
+  background: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+}
+
+/* Faint red alert glow utility allowed by design rules */
+.signal-glow {
+  box-shadow: 0 0 24px var(--accent-signal-glow);
+}
+
+/* Control-room hairline grid utility */
+.hud-grid {
+  background-image:
+    linear-gradient(to right, rgba(31, 31, 31, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 31, 31, 0.35) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+@keyframes dashFlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-dash-flow {
+  animation: dashFlow 1.6s linear infinite;
+}
+
+@keyframes pulseSignal {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.animate-pulse-signal {
+  animation: pulseSignal 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes slideFadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Ensure anchor navigation lands cleanly below the 64px fixed TopBar */
+section[id],
+div[id^="module-"] {
+  scroll-margin-top: 4rem;
+}
+
+/* Presentation Mode: clean fullscreen slide isolation without breaking normal scroll */
+html.presentation-mode header {
+  display: none !important;
+}
+
+html.presentation-mode main {
+  padding-top: 0 !important;
+}
+
+html.presentation-mode [data-slide] {
+  display: none !important;
+}
+
+html.presentation-mode [data-slide][data-slide-active="true"] {
+  display: block !important;
+  min-height: 100svh;
+  padding-bottom: 4.5rem;
+  animation: slideFadeScale 360ms var(--ease-dector) both;
+}
+
+html.presentation-mode [data-slide][data-slide-active="true"] > section {
+  padding-top: 2rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+/* Ensure scroll-scrubbed typography is immediately crisp inside Presentation Mode */
+html.presentation-mode [data-problem-word],
+html.presentation-mode [data-problem-statement],
+html.presentation-mode [data-vision-word] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html.presentation-mode .pin-spacer {
+  height: auto !important;
+  padding: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
